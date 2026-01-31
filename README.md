@@ -1,4 +1,4 @@
-# AI-Based Dyslexia Detection Tool (Ongoing)
+# AI-Based Dyslexia Detection Tool
 
 ## Overview  
 This AI tool detects dyslexia by analyzing reading ability using Web Speech APIs. It identifies challenges with confusing letters and words, assesses reading fluency and comprehension, enabling early diagnosis to support timely intervention and personalized learning assistance.
